@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PushwooshGeozones",
-            url: "https://github.com/Pushwoosh/pushwoosh-ios-sdk/releases/download/7.3.2/PushwooshGeozones.xcframework.zip",
-            checksum: "be8cd9c3ab027619c0520c784889630107921bb3fc285b51c43120e6ff0b42ad"
+            url: "https://github.com/Pushwoosh/pushwoosh-ios-sdk/releases/download/7.3.3/PushwooshGeozones.xcframework.zip",
+            checksum: "0cb4bbd723b389f4444ffba232b5922698deada7089eeac0e1d9b4625ac0ad8d"
         )
     ]
 )
